@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DoctorX Timbó</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('capa.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero img{
+width:180px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:red;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+line-height:1.8;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:red;
+color:white;
+text-decoration:none;
+font-weight:700;
+border-radius:12px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+nav{
+background:black;
+padding:20px;
+display:flex;
+justify-content:center;
+gap:30px;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+nav a:hover{
+color:red;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.title{
+font-size:50px;
+text-align:center;
+margin-bottom:50px;
+}
+
+.title span{
+color:red;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1c1c1c;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.icon{
+font-size:55px;
+}
+
+.card h3{
+margin:15px 0;
+color:red;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about p{
+line-height:1.9;
+font-size:18px;
+color:#ddd;
+}
+
+.contact{
+background:#1c1c1c;
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+.contact p{
+font-size:18px;
+margin:15px 0;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:70px;
+height:70px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:800px){
+
+.hero h1{
+font-size:45px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<img src="logo.png" alt="DoctorX">
+
+<h1>Doctor<span>X</span> Timbó</h1>
+
+<p>
+🍔 Lanches • 🍟 Porções • 🍕 Pizzas • 🥤 Bebidas
+<br><br>
+Retirada no balcão ou entrega por delivery.
+Sabor, qualidade e rapidez para você.
+</p>
+
+<a href="https://wa.me/5547999999999" class="btn">
+Fazer Pedido
+</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#servicos">Cardápio</a>
+<a href="#sobre">Sobre</a>
+<a href="#galeria">Galeria</a>
+<a href="#contato">Contato</a>
+
+</nav>
+
+<section class="container" id="servicos">
+
+<h2 class="title">
+Nossos <span>Destaques</span>
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🍔</div>
+<h3>Lanches</h3>
+<p>Lanches preparados com ingredientes selecionados.</p>
+</div>
+
+<div class="card">
+<div class="icon">🍕</div>
+<h3>Pizzas</h3>
+<p>Pizzas deliciosas para toda a família.</p>
+</div>
+
+<div class="card">
+<div class="icon">🍟</div>
+<h3>Porções</h3>
+<p>Porções variadas para compartilhar.</p>
+</div>
+
+<div class="card">
+<div class="icon">🥤</div>
+<h3>Bebidas</h3>
+<p>Refrigerantes, sucos e bebidas geladas.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="container about" id="sobre">
+
+<img src="foto1.jpg" alt="DoctorX">
+
+<div>
+
+<h2 class="title">
+Sobre o <span>DoctorX</span>
+</h2>
+
+<p>
+O DoctorX Timbó é referência em lanches, pizzas,
+porções e bebidas.
+</p>
+
+<p>
+Atendimento rápido, ambiente agradável e delivery
+para toda a região.
+</p>
+
+<p>
+Venha experimentar nossos sabores e descubra por que
+tantos clientes escolhem o DoctorX.
+</p>
+
+</div>
+
+</section>
+
+<section class="container" id="galeria">
+
+<h2 class="title">
+Nossa <span>Galeria</span>
+</h2>
+
+<div class="gallery">
+
+<img src="foto1.jpg" alt="">
+<img src="foto2.jpg" alt="">
+<img src="foto3.jpg" alt="">
+<img src="foto4.jpg" alt="">
+
+</div>
+
+</section>
+
+<section class="container" id="contato">
+
+<div class="contact">
+
+<h2 class="title">
+Contato
+</h2>
+
+<p>📍 Av. Getúlio Vargas, 577 - Timbó SC</p>
+
+<p>🍔 Lanches • 🍟 Porções • 🍕 Pizzas • 🥤 Bebidas</p>
+
+<p>🛵 Retirada no balcão ou entrega por delivery</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 DoctorX Timbó - Todos os direitos reservados.
+</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5547999999999">
+💬
+</a>
+
+</body>
+</html> 
